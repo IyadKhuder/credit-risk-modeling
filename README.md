@@ -1,6 +1,6 @@
 # Credit Risk Modeling
 
-This assignment goal is to produce an ML model that predicts whether a loan reached 30 or more days past due (30+ DPD), using information intended to be available when a customer applies.
+The goal of this assignment is to produce an ML model that predicts whether a loan reached 30 or more days past due (30+ DPD), using information intended to be available when a customer applies.
 
 The target is derived from `max_dpd`: `target_30dpd = 1` when `max_dpd >= 30`, and `0` otherwise. It records delinquency observed by the dataset's 1 July 2022 snapshot; it does not establish whether a loan would ever become delinquent after that date.
 
