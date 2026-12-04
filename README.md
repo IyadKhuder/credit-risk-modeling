@@ -1,6 +1,6 @@
 # Credit Risk Modeling
 
-This project addresses a data science assignment on consumer-loan credit risk. The notebook estimates whether a loan reached 30 or more days past due (30+ DPD), using information intended to be available when a customer applies.
+This assignment goal is to produce an ML model that predicts whether a loan reached 30 or more days past due (30+ DPD), using information intended to be available when a customer applies.
 
 The target is derived from `max_dpd`: `target_30dpd = 1` when `max_dpd >= 30`, and `0` otherwise. It records delinquency observed by the dataset's 1 July 2022 snapshot; it does not establish whether a loan would ever become delinquent after that date.
 
@@ -21,21 +21,18 @@ The dataset and virtual environment are not included in the repository or ZIP pa
 
 ## Data setup
 
-Obtain the assignment dataset separately. Create a `data` folder in the project root if needed, then place the full file here:
+To protect the dataset’s confidentiality, I have not included it in the public repository or the ZIP. Since you already have the data, you can place it in the data folder as data.csv to run the notebook:
 
 ```text
 data/data.csv
 ```
 
-The notebook reads this path in its first code cell.
-
 ## Run locally
 
-Clone the repository and move into its folder:
+You may clone this repository:
 
 ```text
 git clone https://github.com/IyadKhuder/credit-risk-modeling.git
-cd credit-risk-modeling
 ```
 
 Create and activate a virtual environment. Use the commands for your operating system; if `.venv` already exists, skip the creation command.
