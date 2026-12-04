@@ -17,7 +17,7 @@ credit-risk-modeling/
 └── .venv/                    # local Python environment; excluded from Git
 ```
 
-The dataset and virtual environment are not included in the repository or ZIP package. The notebook uses the full assignment dataset; it does not use `data_sample.csv`.
+The dataset and virtual environment are not included in the repository or ZIP package. 
 
 ## Data setup
 
