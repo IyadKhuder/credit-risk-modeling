@@ -61,7 +61,8 @@ From the project root, start the local Jupyter Notebook server:
 python -m notebook
 ```
 
-Open the local URL printed in the terminal (usually `http://localhost:8888/tree`) and select `main.ipynb`. Restart the kernel and run all cells from top to bottom. The analysis uses the full dataset by default and may take several minutes to complete. Stop the server from the terminal with **Ctrl+C**.
+Open the local URL printed in the terminal (usually `http://localhost:8888/tree`) and select `main.ipynb`. 
+Restart the kernel and run all cells from top to bottom. 
 
 ## Analysis and results
 
