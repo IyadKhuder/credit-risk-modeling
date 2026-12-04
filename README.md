@@ -21,11 +21,7 @@ The dataset and virtual environment are not included in the repository or ZIP pa
 
 ## Data setup
 
-To protect the dataset’s confidentiality, I have not included it in the public repository or the ZIP. Since you already have the data, you can place it in the data folder as data.csv to run the notebook:
-
-```text
-data/data.csv
-```
+To protect the dataset’s confidentiality, I have not included it in the public repository or the ZIP. Since you already have the data, you can place it in the data folder (as shown above) before running the notebook:
 
 ## Run locally
 
